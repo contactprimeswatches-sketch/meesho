@@ -90,7 +90,7 @@ function CheckOutpage({ data }) {
 
   }, []);
 
-  const upiId = "paytm.s31u0uc@pty";
+  const upiId = "Paytm.s3rm0pm@pty";
 
   const payeeName = "Meesho";
 
